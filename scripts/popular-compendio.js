@@ -1,5 +1,5 @@
 /**
- * Script de População do Compêndio - Máscaras de Nyarlathotep (Capítulos: Peru e América)
+ * Script de População do Compêndio - Máscaras de Nyarlathotep (Capítulos: Peru, América e Quênia)
  * Compatível com Foundry VTT v14 e sistema CoC7
  */
 
@@ -1717,6 +1717,748 @@ const AMERICA_DATA = [
   }
 ];
 
+const KENYA_DATA = [
+  // ==========================================
+  // QUÊNIA - ALIADOS OU INDEPENDENTES
+  // ==========================================
+  {
+    name: "Ahja Singh",
+    type: "npc",
+    subFolder: "Aliados e Independentes",
+    characteristics: { str: 40, con: 60, siz: 40, dex: 65, int: 75, app: 55, pow: 45, edu: 65, luck: null },
+    attribs: { hp: { value: 10, max: 10 }, mp: { value: 9, max: 9 }, san: { value: 45, max: 99 }, mov: 5, db: "-1", build: -1, armor: "0" },
+    infos: { occupation: "Comerciante de arte e exportador", age: "63" },
+    attacksPerRound: "1",
+    biography: `<p>Comerciante de arte e exportador. Seus capangas estão descritos em <strong>Capangas de Ahja Singh, Capangas de Oportunidade Igual</strong>.</p>`,
+    skills: [
+      { name: "Briga", value: 30, fighting: true },
+      { name: "Esquivar", value: 30, dodge: true },
+      { name: "Contabilidade", value: 65 },
+      { name: "Encontrar", value: 35 },
+      { name: "Escutar", value: 45 },
+      { name: "Lábia", value: 75 },
+      { name: "Nível de Crédito", value: 55 },
+      { name: "Persuasão", value: 65 },
+      { name: "Psicologia", value: 50 },
+      { name: "Língua (Hindustani)", value: 65 },
+      { name: "Língua (Inglês)", value: 55 },
+      { name: "Língua (Kikuyu)", value: 15 },
+      { name: "Língua (Punjabi)", value: 65 },
+      { name: "Língua (Swahili)", value: 35 }
+    ],
+    weapons: [
+      { name: "Briga", skillName: "Briga", value: 30, damage: "1D3", addStrenth: true, melee: true }
+    ]
+  },
+  {
+    name: "Natalie Smythe-Forbes",
+    type: "npc",
+    subFolder: "Aliados e Independentes",
+    characteristics: { str: 30, con: 40, siz: 35, dex: 55, int: 70, app: 60, pow: 65, edu: 70, luck: 30 },
+    attribs: { hp: { value: 7, max: 7 }, mp: { value: 13, max: 13 }, san: { value: 65, max: 99 }, mov: 7, db: "-1", build: -1, armor: "0" },
+    infos: { occupation: "Editora do Nairobi Star", age: "48" },
+    attacksPerRound: "1",
+    biography: `<p><strong>Talentos Pulp:</strong> <em>Poder Psíquico:</em> Médium 60%. Se os investigadores tentarem trabalhar isso, ela pode contactar os espíritos da família morta do Coronel Endicott ou, talvez, de algum investigador falecido (ou antigo colega — veja Séance, p. 213, Inglaterra, para mais detalhes).</p>`,
+    skills: [
+      { name: "Briga", value: 30, fighting: true },
+      { name: "Esquivar", value: 30, dodge: true },
+      { name: "Arte/Ofício (Editorial)", value: 70 },
+      { name: "Arte/Ofício (Impressão)", value: 40 },
+      { name: "Cavalgar", value: 50 },
+      { name: "Charme", value: 45 },
+      { name: "Contabilidade", value: 50 },
+      { name: "Direito", value: 25 },
+      { name: "Dirigir Automóveis", value: 30 },
+      { name: "Encontrar", value: 45 },
+      { name: "História", value: 45 },
+      { name: "Intimidação", value: 35 },
+      { name: "Lábia", value: 55 },
+      { name: "Nível de Crédito", value: 85 },
+      { name: "Persuasão", value: 50 },
+      { name: "Psicologia", value: 25 },
+      { name: "Língua (Inglês)", value: 80 },
+      { name: "Língua (Swahili)", value: 50 }
+    ],
+    weapons: [
+      { name: "Briga", skillName: "Briga", value: 30, damage: "1D3", addStrenth: true, melee: true }
+    ]
+  },
+  {
+    name: "Bertram \"Pregos\" Nelson",
+    type: "npc",
+    subFolder: "Aliados e Independentes",
+    characteristics: { str: 75, con: 65, siz: 75, dex: 65, int: 55, app: 35, pow: 30, edu: 20, luck: null },
+    attribs: { hp: { value: 14, max: 14 }, mp: { value: 6, max: 6 }, san: { value: 20, max: 99 }, mov: 8, db: "+1D4", build: 1, armor: "0" },
+    infos: { occupation: "Soldado da fortuna", age: "36" },
+    attacksPerRound: "1",
+    biography: `<p><strong>Talentos Pulp:</strong> <em>Cura Rápida:</em> cura natural aumentada para +3 pontos de vida por dia. <em>Golpe Pesado:</em> pode gastar 10 pontos de Sorte para receber um dado adicional de dano em combate corpo a corpo (o dado depende do tipo de arma utilizada).</p>`,
+    skills: [
+      { name: "Briga", value: 70, fighting: true },
+      { name: "Armas de Fogo ( Rifles/Espingardas )", value: 55, firearms: true },
+      { name: "Esquivar", value: 65, dodge: true },
+      { name: "Agir Antes de Pensar", value: 55 },
+      { name: "Arremessar", value: 35 },
+      { name: "Consertos Elétricos", value: 15 },
+      { name: "Consertos Mecânicos", value: 40 },
+      { name: "Demolições", value: 25 },
+      { name: "Encontrar", value: 50 },
+      { name: "Escalar", value: 55 },
+      { name: "Escutar", value: 25 },
+      { name: "Furtividade", value: 60 },
+      { name: "Lábia", value: 20 },
+      { name: "Natação", value: 35 },
+      { name: "Nível de Crédito", value: 43 },
+      { name: "Saltar", value: 40 },
+      { name: "Língua (Inglês)", value: 45 },
+      { name: "Língua (Kikuyu)", value: 18 },
+      { name: "Língua (Luo)", value: 19 },
+      { name: "Língua (Maasai)", value: 15 },
+      { name: "Língua (Nandi)", value: 10 },
+      { name: "Língua (Swahili)", value: 25 }
+    ],
+    weapons: [
+      { name: "Briga", skillName: "Briga", value: 70, damage: "1D3", addStrenth: true, melee: true },
+      { name: "Faca Média", skillName: "Briga", value: 70, damage: "1D4+2", addStrenth: true, melee: true },
+      { name: "Porrete Pequeno", skillName: "Briga", value: 70, damage: "1D6", addStrenth: true, melee: true },
+      { name: "Rifle Lee Enfield .303", skillName: "Armas de Fogo ( Rifles/Espingardas )", value: 55, damage: "2D6+4", addStrenth: false, melee: false },
+      { name: "Espingarda Calibre 20 (2C)", skillName: "Armas de Fogo ( Rifles/Espingardas )", value: 55, damage: "2D6/1D6/1D3", addStrenth: false, melee: false }
+    ]
+  },
+  {
+    name: "Johnstone Kenyatta",
+    type: "npc",
+    subFolder: "Aliados e Independentes",
+    characteristics: { str: 70, con: 65, siz: 70, dex: 50, int: 85, app: 65, pow: 90, edu: 70, luck: 90 },
+    attribs: { hp: { value: 13, max: 13 }, mp: { value: 18, max: 18 }, san: { value: 90, max: 94 }, mov: 8, db: "+1D4", build: 1, armor: "0" },
+    infos: { occupation: "Ativista político", age: "32" },
+    attacksPerRound: "1",
+    biography: `<p><strong>Opção Pulp para Johnstone Kenyatta?</strong> Johnstone Kenyatta é uma pessoa do mundo real e, como tal, parece inadequado transformá-lo num herói de ação pulp. Porém, ele recebeu um valor alto de Sorte, que deve ser suficiente para mantê-lo a salvo.</p>`,
+    skills: [
+      { name: "Briga", value: 30, fighting: true },
+      { name: "Esquivar", value: 50, dodge: true },
+      { name: "Charme", value: 60 },
+      { name: "Direito", value: 65 },
+      { name: "História", value: 70 },
+      { name: "Mythos de Cthulhu", value: 5 },
+      { name: "Nível de Crédito", value: 42 },
+      { name: "Ocultismo", value: 15 },
+      { name: "Persuasão", value: 80 },
+      { name: "Usar Bibliotecas", value: 45 },
+      { name: "Língua (Inglês)", value: 70 },
+      { name: "Língua (Kikuyu)", value: 80 },
+      { name: "Língua (Luo)", value: 35 },
+      { name: "Língua (Swahili)", value: 60 }
+    ],
+    weapons: [
+      { name: "Briga", skillName: "Briga", value: 30, damage: "1D3", addStrenth: true, melee: true }
+    ]
+  },
+  // CAPANGAS DE AHJA SINGH, CAPANGAS DE OPORTUNIDADE IGUAL (4 variações)
+  ...[
+    { tag: "Indiano",  str: 70, con: 65, siz: 70, dex: 70, int: 50, app: 45, pow: 60, edu: 25, san: 60, hp: 13, mov: 8, mp: 12 },
+    { tag: "Africano", str: 80, con: 60, siz: 70, dex: 65, int: 55, app: 50, pow: 50, edu: 25, san: 50, hp: 13, mov: 8, mp: 10 },
+    { tag: "Irlandês", str: 75, con: 70, siz: 65, dex: 60, int: 55, app: 65, pow: 50, edu: 40, san: 50, hp: 13, mov: 8, mp: 10 },
+    { tag: "Árabe",    str: 75, con: 90, siz: 55, dex: 55, int: 70, app: 50, pow: 55, edu: 30, san: 55, hp: 14, mov: 9, mp: 11 }
+  ].map(c => ({
+    name: `Capanga de Ahja Singh (${c.tag})`,
+    type: "npc",
+    subFolder: "Aliados e Independentes",
+    characteristics: { str: c.str, con: c.con, siz: c.siz, dex: c.dex, int: c.int, app: c.app, pow: c.pow, edu: c.edu, luck: null },
+    attribs: { hp: { value: c.hp, max: c.hp }, mp: { value: c.mp, max: c.mp }, san: { value: c.san, max: 99 }, mov: c.mov, db: "+1D4", build: 1, armor: "0" },
+    infos: { occupation: "Capanga de Ahja Singh" },
+    attacksPerRound: "1",
+    biography: `<p>Capangas de Ahja Singh, Capangas de Oportunidade Igual. Línguas: várias, assuma Árabe 35%, Inglês 35%, Hindustani 35% e Suaíli 35%.</p>`,
+    skills: [
+      { name: "Briga", value: 55, fighting: true },
+      { name: "Esquivar", value: 50, dodge: true },
+      { name: "Arremessar", value: 55 },
+      { name: "Encontrar", value: 55 },
+      { name: "Escalar", value: 60 },
+      { name: "Escutar", value: 45 },
+      { name: "Furtividade", value: 50 },
+      { name: "Lábia", value: 25 },
+      { name: "Psicologia", value: 40 },
+      { name: "Saltar", value: 45 },
+      { name: "Língua (Árabe)", value: 35 },
+      { name: "Língua (Inglês)", value: 35 },
+      { name: "Língua (Hindustani)", value: 35 },
+      { name: "Língua (Swahili)", value: 35 }
+    ],
+    weapons: [
+      { name: "Briga", skillName: "Briga", value: 55, damage: "1D3", addStrenth: true, melee: true },
+      { name: "Cassetete / Faca Média", skillName: "Briga", value: 55, damage: "1D4+2", addStrenth: true, melee: true }
+    ]
+  })),
+  {
+    name: "Neville Jermyn",
+    type: "npc",
+    subFolder: "Aliados e Independentes",
+    characteristics: { str: 40, con: 30, siz: 50, dex: 40, int: 65, app: 50, pow: 50, edu: 80, luck: 25 },
+    attribs: { hp: { value: 8, max: 8 }, mp: { value: 10, max: 10 }, san: { value: 25, max: 96 }, mov: 7, db: "0", build: 0, armor: "0" },
+    infos: { occupation: "Advogado e excêntrico", age: "31" },
+    attacksPerRound: "1",
+    biography: `<p>Advogado excêntrico.</p>`,
+    skills: [
+      { name: "Briga", value: 35, fighting: true },
+      { name: "Esquivar", value: 30, dodge: true },
+      { name: "Antropologia", value: 25 },
+      { name: "Arqueologia", value: 35 },
+      { name: "Cavalgar", value: 50 },
+      { name: "Direito", value: 35 },
+      { name: "História", value: 20 },
+      { name: "Lábia", value: 45 },
+      { name: "Mythos de Cthulhu", value: 3 },
+      { name: "Nível de Crédito", value: 64 },
+      { name: "Ocultismo", value: 15 },
+      { name: "Persuasão", value: 40 },
+      { name: "Usar Bibliotecas", value: 45 },
+      { name: "Língua (Inglês)", value: 80 },
+      { name: "Língua (Swahili)", value: 70 }
+    ],
+    weapons: [
+      { name: "Briga", skillName: "Briga", value: 35, damage: "1D3", addStrenth: true, melee: true }
+    ]
+  },
+  {
+    name: "Dr. Horace Starret",
+    type: "npc",
+    subFolder: "Aliados e Independentes",
+    characteristics: { str: 30, con: 60, siz: 50, dex: 60, int: 65, app: 45, pow: 25, edu: 90, luck: null },
+    attribs: { hp: { value: 11, max: 11 }, mp: { value: 5, max: 5 }, san: { value: 25, max: 99 }, mov: 5, db: "-1", build: -1, armor: "0" },
+    infos: { occupation: "Médico e reitor anglicano", age: "61" },
+    attacksPerRound: "1",
+    biography: `<p>Médico e reitor anglicano.</p>`,
+    skills: [
+      { name: "Briga", value: 25, fighting: true },
+      { name: "Esquivar", value: 30, dodge: true },
+      { name: "Antropologia", value: 10 },
+      { name: "Ciência (Farmácia)", value: 35 },
+      { name: "Ciência (Química)", value: 40 },
+      { name: "Direito", value: 25 },
+      { name: "Dirigir Automóveis", value: 15 },
+      { name: "Encontrar", value: 40 },
+      { name: "História", value: 50 },
+      { name: "Medicina", value: 55 },
+      { name: "Nível de Crédito", value: 53 },
+      { name: "Persuasão", value: 60 },
+      { name: "Primeiros Socorros", value: 95 },
+      { name: "Psicologia", value: 20 },
+      { name: "Tradição (Cristianismo)", value: 60 },
+      { name: "Língua (Inglês)", value: 90 },
+      { name: "Língua (Swahili)", value: 50 }
+    ],
+    weapons: [
+      { name: "Briga", skillName: "Briga", value: 25, damage: "1D3", addStrenth: true, melee: true }
+    ]
+  },
+  {
+    name: "Sam Mariga",
+    type: "npc",
+    subFolder: "Aliados e Independentes",
+    characteristics: { str: 80, con: 75, siz: 90, dex: 65, int: 65, app: 65, pow: 85, edu: 20, luck: null },
+    attribs: { hp: { value: 16, max: 16 }, mp: { value: 17, max: 17 }, san: { value: 85, max: 89 }, mov: 5, db: "+1D6", build: 2, armor: "0" },
+    infos: { occupation: "Jardineiro e nacionalista", age: "53" },
+    attacksPerRound: "1",
+    biography: `<p><strong>Talentos Pulp:</strong> <em>Visão Aguçada:</em> ganha um dado de bônus em testes de Encontrar. <em>Alerta:</em> nunca está surpreso em combate.</p>`,
+    skills: [
+      { name: "Briga", value: 60, fighting: true },
+      { name: "Esquivar", value: 35, dodge: true },
+      { name: "Arremessar", value: 70 },
+      { name: "Arte/Ofício (Canto)", value: 50 },
+      { name: "Escalar", value: 70 },
+      { name: "Escutar", value: 65 },
+      { name: "Furtividade", value: 40 },
+      { name: "Mundo Natural", value: 70 },
+      { name: "Mythos de Cthulhu", value: 10 },
+      { name: "Natação", value: 50 },
+      { name: "Nível de Crédito", value: 34 },
+      { name: "Ocultismo", value: 25 },
+      { name: "Persuasão", value: 50 },
+      { name: "Primeiros Socorros", value: 60 },
+      { name: "Psicologia", value: 65 },
+      { name: "Rastrear", value: 80 },
+      { name: "Língua (Inglês)", value: 35 },
+      { name: "Língua (Kikuyu)", value: 65 },
+      { name: "Língua (Luo)", value: 35 },
+      { name: "Língua (Swahili)", value: 50 }
+    ],
+    weapons: [
+      { name: "Briga", skillName: "Briga", value: 60, damage: "1D3", addStrenth: true, melee: true },
+      { name: "Faca Média", skillName: "Briga", value: 60, damage: "1D4+2", addStrenth: true, melee: true },
+      { name: "Pá de Jardim", skillName: "Briga", value: 60, damage: "1D8", addStrenth: true, melee: true }
+    ]
+  },
+  {
+    name: "Velho Bundari",
+    type: "npc",
+    subFolder: "Aliados e Independentes",
+    characteristics: { str: 15, con: 90, siz: 35, dex: 60, int: 65, app: 70, pow: 125, edu: 75, luck: 90 },
+    attribs: { hp: { value: 12, max: 12 }, mp: { value: 25, max: 25 }, san: { value: 50, max: 54 }, mov: 3, db: "-2", build: -2, armor: "0" },
+    infos: { occupation: "Mago tribal ancião", age: "80" },
+    attacksPerRound: "1",
+    biography: `<p><strong>Combate Pulp:</strong> Ataques por rodada: 2. Briga 60% (30/12), 1D3 de dano (ignore a penalidade do Dano Extra); Esquivar 80% (40/16).</p>
+    <p><strong>Talentos Pulp:</strong> <em>Poder Psíquico:</em> Psicometria 70%; sente as conexões emocionais de objetos inanimados. <em>Força de Vontade:</em> recebe um dado de bônus ao fazer testes de POD.</p>
+    <p><strong>Feitiços:</strong> Comandar Animal*, Cura*, Esconjurar o Diabo*, Poder de Nyambe*, Serenidade Terrena*, Ver o Perdido*, Viajar para o Outro Lado* e outros feitiços que o Guardião achar adequado. <em>*Veja o Apêndice B: Feitiços.</em></p>`,
+    skills: [
+      { name: "Briga", value: 20, fighting: true },
+      { name: "Esquivar", value: 30, dodge: true },
+      { name: "Encontrar", value: 75 },
+      { name: "Escutar", value: 75 },
+      { name: "Furtividade", value: 65 },
+      { name: "Medicina", value: 40 },
+      { name: "Mythos de Cthulhu", value: 45 },
+      { name: "Ocultismo", value: 80 },
+      { name: "Persuasão", value: 65 },
+      { name: "Prever o Futuro", value: 90 },
+      { name: "Psicologia", value: 80 },
+      { name: "Rastrear", value: 50 },
+      { name: "Ver o Passado como se fosse o Presente", value: 80 },
+      { name: "Viajar para outros Planos de Existência", value: 80 },
+      { name: "Língua (Inglês)", value: 24 },
+      { name: "Língua (Kikuyu)", value: 85 },
+      { name: "Língua (Swahili)", value: 55 }
+    ],
+    weapons: [
+      { name: "Briga", skillName: "Briga", value: 20, damage: "1D3", addStrenth: true, melee: true }
+    ]
+  },
+  {
+    name: "Okomu",
+    type: "npc",
+    subFolder: "Aliados e Independentes",
+    characteristics: { str: 75, con: 60, siz: 55, dex: 80, int: 75, app: 75, pow: 65, edu: 55, luck: 30 },
+    attribs: { hp: { value: 11, max: 11 }, mp: { value: 13, max: 13 }, san: { value: 65, max: 84 }, mov: 9, db: "+1D4", build: 1, armor: "0" },
+    infos: { occupation: "Assistente de Bundari", age: "23" },
+    attacksPerRound: "1",
+    biography: `<p><strong>Combate Pulp:</strong> Ataques por rodada: 1. Briga 80% (40/16), 1D3 + 1D4 de dano; Esquivar 70% (35/14).</p>
+    <p><strong>Talentos Pulp:</strong> <em>Linguista:</em> consegue determinar qual língua está sendo falada (ou que está escrita); recebe um dado de bônus em teste de Língua. <em>Alerta:</em> nunca fica surpreso em combate.</p>`,
+    skills: [
+      { name: "Briga", value: 50, fighting: true },
+      { name: "Esquivar", value: 50, dodge: true },
+      { name: "Charme", value: 40 },
+      { name: "Encontrar", value: 60 },
+      { name: "Furtividade", value: 65 },
+      { name: "Mythos de Cthulhu", value: 15 },
+      { name: "Ocultismo", value: 40 },
+      { name: "Psicologia", value: 70 },
+      { name: "Rastrear", value: 60 },
+      { name: "Língua (Inglês)", value: 60 },
+      { name: "Língua (Kikuyu)", value: 70 },
+      { name: "Língua (Swahili)", value: 50 }
+    ],
+    weapons: [
+      { name: "Briga", skillName: "Briga", value: 50, damage: "1D3", addStrenth: true, melee: true }
+    ]
+  },
+
+  // ==========================================
+  // QUÊNIA - ANIMAIS DA ÁFRICA
+  // ==========================================
+  {
+    name: "Porco do Mato e Javali Selvagem",
+    type: "creature",
+    subFolder: "Animais da África",
+    characteristics: { str: 55, con: 65, siz: 55, dex: 35, int: null, app: null, pow: 35, edu: null, luck: null },
+    attribs: { hp: { value: 12, max: 12 }, mp: { value: 7, max: 7 }, san: { value: null, max: null }, mov: 10, db: "0", build: 0, armor: "3" },
+    infos: { occupation: "Animal selvagem" },
+    attacksPerRound: "1",
+    sanLoss: { checkPassed: "0", checkFailled: "0" },
+    biography: `<p>Perfil genérico para animais que podem causar problemas para os investigadores. Ataques por rodada: 1 (chute, mordida, pancada).</p>
+    <p><strong>Armadura:</strong> 3 pontos de pelo, couro e músculo.</p>`,
+    skills: [
+      { name: "Briga", value: 40, fighting: true },
+      { name: "Esquivar", value: 20, dodge: true },
+      { name: "Farejar Inimigo", value: 50 }
+    ],
+    weapons: [
+      { name: "Briga", skillName: "Briga", value: 40, damage: "1D3", addStrenth: true, melee: true },
+      { name: "Presas", skillName: "Briga", value: 40, damage: "1D8", addStrenth: true, melee: true }
+    ]
+  },
+  {
+    name: "Elefante Africano",
+    type: "creature",
+    subFolder: "Animais da África",
+    characteristics: { str: 275, con: 130, siz: 315, dex: 50, int: null, app: null, pow: 65, edu: null, luck: null },
+    attribs: { hp: { value: 44, max: 44 }, mp: { value: 13, max: 13 }, san: { value: null, max: null }, mov: 10, db: "+6D6", build: 7, armor: "8" },
+    infos: { occupation: "Animal selvagem" },
+    attacksPerRound: "1",
+    sanLoss: { checkPassed: "0", checkFailled: "0" },
+    biography: `<p>Perfil genérico para animais que podem causar problemas para os investigadores. Ataques por rodada: 1 (pancada, atropelar, chute).</p>
+    <p><strong>Agarrar com a Tromba (mnbr):</strong> 50% (25/10), agarrar/prender.</p>
+    <p><strong>Armadura:</strong> 8 pontos de couro.</p>`,
+    skills: [
+      { name: "Briga", value: 50, fighting: true },
+      { name: "Esquivar", value: 25, dodge: true },
+      { name: "Agarrar com a Tromba", value: 50, fighting: true },
+      { name: "Escutar", value: 80 },
+      { name: "Farejar Algo Interessante", value: 95 }
+    ],
+    weapons: [
+      { name: "Briga", skillName: "Briga", value: 50, damage: "4D6+6D6", addStrenth: false, melee: true },
+      { name: "Erguer e Pisotear", skillName: "Briga", value: 50, damage: "8D6+6D6", addStrenth: false, melee: true },
+      { name: "Marfim", skillName: "Briga", value: 50, damage: "6D6", addStrenth: false, melee: true }
+    ]
+  },
+  {
+    name: "Rinoceronte Negro",
+    type: "creature",
+    subFolder: "Animais da África",
+    characteristics: { str: 205, con: 100, siz: 205, dex: 35, int: null, app: null, pow: 50, edu: null, luck: null },
+    attribs: { hp: { value: 30, max: 30 }, mp: { value: 10, max: 10 }, san: { value: null, max: null }, mov: 15, db: "+4D6", build: 5, armor: "10" },
+    infos: { occupation: "Animal selvagem" },
+    attacksPerRound: "1",
+    sanLoss: { checkPassed: "0", checkFailled: "0" },
+    biography: `<p>Perfil genérico para animais que podem causar problemas para os investigadores. Ataques por rodada: 1 (pancada, investida, pisotear).</p>
+    <p><strong>Pisotear:</strong> 3D10 + 4D6 de dano contra um oponente caído.</p>
+    <p><strong>Armadura:</strong> 10 pontos de couro.</p>`,
+    skills: [
+      { name: "Briga", value: 50, fighting: true },
+      { name: "Esquivar", value: 20, dodge: true },
+      { name: "Investida", value: 50, fighting: true },
+      { name: "Pisotear", value: 75, fighting: true },
+      { name: "Farejar Perigo", value: 60 },
+      { name: "Ficar Irritado", value: 70 }
+    ],
+    weapons: [
+      { name: "Briga", skillName: "Briga", value: 50, damage: "4D6", addStrenth: false, melee: true },
+      { name: "Investida", skillName: "Investida", value: 50, damage: "1D10+4D6", addStrenth: false, melee: true },
+      { name: "Pisotear (oponente caído)", skillName: "Pisotear", value: 75, damage: "3D10+4D6", addStrenth: false, melee: true }
+    ]
+  },
+
+  // ==========================================
+  // QUÊNIA - ADVERSÁRIOS E MONSTROS
+  // ==========================================
+  {
+    name: "Guarda-costas de M'Weru (Cultista de Elite)",
+    type: "npc",
+    subFolder: "Adversários e Monstros",
+    characteristics: { str: 85, con: 80, siz: 80, dex: 80, int: 50, app: 50, pow: 65, edu: 30, luck: null },
+    attribs: { hp: { value: 16, max: 16 }, mp: { value: 13, max: 13 }, san: { value: 0, max: 85 }, mov: 8, db: "+1D6", build: 2, armor: "0" },
+    infos: { occupation: "Cultista de elite da Língua Sangrenta" },
+    attacksPerRound: "1",
+    biography: `<p>Use este perfil para todos os cultistas mais fortes, como os que protegem M'Weru.</p>
+    <p><strong>†</strong> Faca de Arremesso Africana: mais 1D4 de dano causado ao remover a arma; negado por um teste de Medicina ou Primeiros Socorros.</p>
+    <p><strong>Línguas:</strong> Fluente na língua da sua própria tribo, mas um pouco de Kikuyu 40%, Maasai 40%, Nandi 40%, Suaíli 30%.</p>`,
+    skills: [
+      { name: "Briga", value: 60, fighting: true },
+      { name: "Esquivar", value: 45, dodge: true },
+      { name: "Lutar (Lança)", value: 60, fighting: true },
+      { name: "Armas de Fogo (Arco)", value: 60, firearms: true },
+      { name: "Arremessar", value: 55 },
+      { name: "Arte/Ofício (Canto)", value: 25 },
+      { name: "Arte/Ofício (Dança Tribal)", value: 55 },
+      { name: "Encontrar", value: 60 },
+      { name: "Escalar", value: 65 },
+      { name: "Escutar", value: 60 },
+      { name: "Furtividade", value: 70 },
+      { name: "Mythos de Cthulhu", value: 14 },
+      { name: "Psicologia", value: 45 },
+      { name: "Rastrear", value: 85 },
+      { name: "Saltar", value: 70 },
+      { name: "Língua (Kikuyu)", value: 40 },
+      { name: "Língua (Maasai)", value: 40 },
+      { name: "Língua (Nandi)", value: 40 },
+      { name: "Língua (Swahili)", value: 30 }
+    ],
+    weapons: [
+      { name: "Briga", skillName: "Briga", value: 60, damage: "1D3", addStrenth: true, melee: true },
+      { name: "Panga", skillName: "Briga", value: 60, damage: "1D8", addStrenth: true, melee: true },
+      { name: "Porrete", skillName: "Briga", value: 60, damage: "1D8+1", addStrenth: true, melee: true },
+      { name: "Lança", skillName: "Lutar (Lança)", value: 60, damage: "1D8", addStrenth: true, melee: true },
+      { name: "Faca de Arremesso Africana", skillName: "Arremessar", value: 55, damage: "1D4+2+1D3 (+1D4† ao remover)", addStrenth: false, melee: false },
+      { name: "Arco", skillName: "Armas de Fogo (Arco)", value: 60, damage: "1D6", addStrenth: false, melee: false }
+    ]
+  },
+  {
+    name: "Taan Kaur",
+    type: "npc",
+    subFolder: "Adversários e Monstros",
+    characteristics: { str: 40, con: 50, siz: 45, dex: 75, int: 75, app: 60, pow: 95, edu: 30, luck: 50 },
+    attribs: { hp: { value: 9, max: 9 }, mp: { value: 19, max: 19 }, san: { value: 0, max: 80 }, mov: 7, db: "0", build: 0, armor: "0" },
+    infos: { occupation: "Vendedora de chá e agente da Língua Sangrenta", age: "45" },
+    attacksPerRound: "1",
+    biography: `<p><strong>PMs:</strong> tem acesso a até 30 pontos de magia adicionais — veja Anel de Taan, p. 653, Apêndice D: Artefatos.</p>
+    <p><strong>Talentos Pulp:</strong> <em>Casca-grossa:</em> absorve dano, pode gastar 10 pontos de Sorte para ignorar 5 pontos de dano recebidos em uma rodada de combate. <em>Mestre dos Disfarces:</em> pode gastar 10 pontos de Sorte para receber um dado de bônus em Disfarce.</p>
+    <p><strong>Feitiços:</strong> Contactar Pequeno Rastejante (Nyarlathotep), Deixar Cego*, Invocar/Vincular Vampiro de Fogo. <em>*Veja o Apêndice B: Feitiços; Kaur pode usar este feitiço uma vez, mas ao fazê-lo receberá dano físico, pois ela não tem os pontos de magia necessários.</em></p>`,
+    skills: [
+      { name: "Briga", value: 50, fighting: true },
+      { name: "Esquivar", value: 60, dodge: true },
+      { name: "Arremessar", value: 35 },
+      { name: "Ciência (Farmácia)", value: 35 },
+      { name: "Contabilidade", value: 35 },
+      { name: "Disfarce", value: 50 },
+      { name: "Encontrar", value: 35 },
+      { name: "Escalar", value: 50 },
+      { name: "Escutar", value: 55 },
+      { name: "Furtividade", value: 65 },
+      { name: "Intimidação", value: 70 },
+      { name: "Lábia", value: 35 },
+      { name: "Mythos de Cthulhu", value: 19 },
+      { name: "Nível de Crédito", value: 25 },
+      { name: "Persuasão", value: 75 },
+      { name: "Psicologia", value: 20 },
+      { name: "Saltar", value: 50 },
+      { name: "Xadrez", value: 50 },
+      { name: "Língua (Chinês)", value: 20 },
+      { name: "Língua (Hindustani)", value: 35 },
+      { name: "Língua (Inglês)", value: 35 },
+      { name: "Língua (Kikuyu)", value: 15 },
+      { name: "Língua (Punjabi)", value: 65 },
+      { name: "Língua (Swahili)", value: 35 }
+    ],
+    weapons: [
+      { name: "Briga", skillName: "Briga", value: 50, damage: "1D3", addStrenth: true, melee: true },
+      { name: "Adaga", skillName: "Briga", value: 50, damage: "1D4", addStrenth: true, melee: true },
+      { name: "Porrete", skillName: "Briga", value: 50, damage: "1D8+1", addStrenth: true, melee: true }
+    ]
+  },
+  {
+    name: "Avtar Singh",
+    type: "npc",
+    subFolder: "Adversários e Monstros",
+    characteristics: { str: 60, con: 70, siz: 55, dex: 85, int: 55, app: 80, pow: 35, edu: 35, luck: null },
+    attribs: { hp: { value: 12, max: 12 }, mp: { value: 7, max: 7 }, san: { value: 35, max: 99 }, mov: 9, db: "0", build: 0, armor: "0" },
+    infos: { occupation: "Sobrinho de Taan Kaur", age: "19" },
+    attacksPerRound: "1",
+    biography: `<p><strong>Talentos Pulp:</strong> <em>Sombra:</em> reduz a dificuldade em um nível ou recebe dado de bônus (a critério do Guardião) em testes de Furtividade, e se estiver escondido, pode fazer dois ataques de surpresa antes de ser avistado. <em>Resistência:</em> recebe um dado de bônus ao fazer testes de CON (incluindo para determinar a taxa de Movimento em perseguições).</p>`,
+    skills: [
+      { name: "Briga", value: 50, fighting: true },
+      { name: "Esquivar", value: 70, dodge: true },
+      { name: "Arremessar", value: 60 },
+      { name: "Charme", value: 60 },
+      { name: "Encontrar", value: 55 },
+      { name: "Escalar", value: 40 },
+      { name: "Escutar", value: 55 },
+      { name: "Furtividade", value: 85 },
+      { name: "Lábia", value: 25 },
+      { name: "Nível de Crédito", value: 15 },
+      { name: "Psicologia", value: 20 },
+      { name: "Saltar", value: 40 },
+      { name: "Xadrez", value: 70 },
+      { name: "Língua (Hindustani)", value: 55 },
+      { name: "Língua (Inglês)", value: 45 },
+      { name: "Língua (Kikuyu)", value: 10 },
+      { name: "Língua (Punjabi)", value: 55 },
+      { name: "Língua (Swahili)", value: 35 }
+    ],
+    weapons: [
+      { name: "Briga", skillName: "Briga", value: 50, damage: "1D3", addStrenth: true, melee: true },
+      { name: "Adaga", skillName: "Briga", value: 50, damage: "1D4", addStrenth: true, melee: true }
+    ]
+  },
+  // CULTISTA PADRÃO DA LÍNGUA SANGRENTA (QUÊNIA), CAPANGAS DIVERSOS 1 A 8
+  ...[
+    { num: 1, str: 40, con: 35, siz: 45, dex: 80, int: 55, app: 40, pow: 45, edu: 25, hp: 8,  mov: 8, mp: 9 },
+    { num: 2, str: 50, con: 50, siz: 50, dex: 80, int: 55, app: 40, pow: 45, edu: 30, hp: 10, mov: 8, mp: 9 },
+    { num: 3, str: 40, con: 45, siz: 45, dex: 80, int: 60, app: 50, pow: 30, edu: 15, hp: 9,  mov: 8, mp: 6 },
+    { num: 4, str: 55, con: 80, siz: 50, dex: 65, int: 40, app: 15, pow: 35, edu: 20, hp: 13, mov: 9, mp: 7 },
+    { num: 5, str: 55, con: 70, siz: 65, dex: 65, int: 45, app: 25, pow: 30, edu: 20, hp: 13, mov: 8, mp: 6 },
+    { num: 6, str: 65, con: 60, siz: 40, dex: 65, int: 25, app: 25, pow: 25, edu: 30, hp: 10, mov: 9, mp: 5 },
+    { num: 7, str: 75, con: 50, siz: 40, dex: 50, int: 40, app: 20, pow: 45, edu: 35, hp: 9,  mov: 9, mp: 9 },
+    { num: 8, str: 60, con: 70, siz: 60, dex: 50, int: 65, app: 35, pow: 40, edu: 25, hp: 13, mov: 8, mp: 8 }
+  ].map(c => ({
+    name: `Cultista da Língua Sangrenta (Quênia) #${c.num}`,
+    type: "npc",
+    subFolder: "Adversários e Monstros",
+    characteristics: { str: c.str, con: c.con, siz: c.siz, dex: c.dex, int: c.int, app: c.app, pow: c.pow, edu: c.edu, luck: null },
+    attribs: { hp: { value: c.hp, max: c.hp }, mp: { value: c.mp, max: c.mp }, san: { value: 0, max: 89 }, mov: c.mov, db: "0", build: 0, armor: "0" },
+    infos: { occupation: "Capanga do Culto da Língua Sangrenta" },
+    attacksPerRound: "1",
+    biography: `<p>Use este perfil para os cultistas medianos; veja Guarda-costas de M'Weru para cultistas mais avançados e mais fortes.</p>
+    <p><strong>Combate Pulp:</strong> Ataques por rodada: 1. Briga 45% (22/9), 1D3; Panga 45% (22/9), 1D8; Porrete 45% (22/9), 1D8+1; Lança 55% (27/11), 1D8; Arco 55% (27/11), 1D6; Esquivar 35% (17/7).</p>
+    <p><strong>Línguas:</strong> Fluente na língua de sua própria tribo mais um pouco de Kikuyu 40%, Maasai 40%, Nandi 40%, Suaíli 30%.</p>`,
+    skills: [
+      { name: "Briga", value: 30, fighting: true },
+      { name: "Lutar (Lança)", value: 40, fighting: true },
+      { name: "Armas de Fogo (Arco)", value: 40, firearms: true },
+      { name: "Esquivar", value: 30, dodge: true },
+      { name: "Arte/Ofício (Canto)", value: 25 },
+      { name: "Arte/Ofício (Dança Tribal)", value: 45 },
+      { name: "Encontrar", value: 45 },
+      { name: "Escalar", value: 60 },
+      { name: "Escutar", value: 60 },
+      { name: "Furtividade", value: 60 },
+      { name: "Mythos de Cthulhu", value: 10 },
+      { name: "Psicologia", value: 40 },
+      { name: "Rastrear", value: 75 },
+      { name: "Saltar", value: 60 },
+      { name: "Língua (Kikuyu)", value: 40 },
+      { name: "Língua (Maasai)", value: 40 },
+      { name: "Língua (Nandi)", value: 40 },
+      { name: "Língua (Swahili)", value: 30 }
+    ],
+    weapons: [
+      { name: "Briga", skillName: "Briga", value: 30, damage: "1D3", addStrenth: true, melee: true },
+      { name: "Panga", skillName: "Briga", value: 30, damage: "1D8", addStrenth: true, melee: true },
+      { name: "Porrete", skillName: "Briga", value: 30, damage: "1D8+1", addStrenth: true, melee: true },
+      { name: "Lança", skillName: "Lutar (Lança)", value: 40, damage: "1D8", addStrenth: true, melee: true },
+      { name: "Arco", skillName: "Armas de Fogo (Arco)", value: 40, damage: "1D6", addStrenth: false, melee: false }
+    ]
+  })),
+  {
+    name: "M'Weru",
+    type: "npc",
+    subFolder: "Adversários e Monstros",
+    characteristics: { str: 50, con: 100, siz: 50, dex: 80, int: 85, app: 90, pow: 95, edu: 75, luck: 90 },
+    attribs: { hp: { value: 15, max: 15 }, mp: { value: 19, max: 19 }, san: { value: 0, max: 61 }, mov: 8, db: "0", build: 0, armor: "0" },
+    infos: { occupation: "Sumo sacerdotisa", age: "26" },
+    attacksPerRound: "1",
+    biography: `<p><strong>†</strong> Faca de Arremesso Africana: mais 1D4 de dano causado ao remover a arma; negado por um teste de Medicina ou Primeiros Socorros.</p>
+    <p><strong>Feitiços:</strong> Aperto de Nyogtha, Contactar Nyarlathotep, Criar Ciimba*, Dominação, Drenar Poder*, Encantar Apito, Encarquilhar, Enviar Sonho*, Invocar Cthugha, Invocar/Vincular Byakhee, Invocar/Vincular Horror Caçador, Maldição Pavorosa de Azathoth, Mãos de Colubra*, Punho de Yog-Sothoth, Rajada Mental, Símbolo Vooriano, Vincular Animal* (inclui Coluna de Formigas, Mamba Verde, Leopardo, Macaco-Aranha e Rato) e outros que o Guardião desejar. <em>*Veja Apêndice B: Feitiços.</em></p>
+    <hr>
+    <p><strong>PULP: M'WERU.</strong> M'Weru é uma adversária importante; muito de seu poder é atribuído ao seu repertório de feitiços, aprimorado ainda mais pela sua quantidade disponível de pontos de magia no altar (na Montanha do Vento Agourento) ou, se ela não estiver próxima ao altar, pela possibilidade de convocar Nyarlathotep (utilizando o amuleto que ela usa como medalhão no pescoço) para fornecer a ela um fluxo de pontos de magia — enquanto ela estiver com o amuleto, pode usar 10 pontos de Sorte para recarregar totalmente seus pontos de vida ou de magia pessoais.</p>
+    <p><strong>Combate Pulp:</strong> Ataques por rodada: 2. Briga 80% (40/16), 1D3 de dano, ou adaga 1D4; Panga 75% (37/15), 1D8 de dano; Esquivar 80% (40/16).</p>
+    <p><strong>Talentos Pulp:</strong> <em>Mestra dos Disfarces:</em> pode gastar 10 pontos de Sorte para receber um dado de bônus em Disfarce ou Arte/Ofício (Atuação), incluindo ventriloquismo. Se alguém estiver tentando detectar o disfarce, a dificuldade do teste de Encontrar e Psicologia é aumentada para Difícil. <em>Pés Ligeiros:</em> pode gastar 10 pontos de Sorte para evitar ficar em menor número em um encontro de combate.</p>`,
+    skills: [
+      { name: "Briga", value: 50, fighting: true },
+      { name: "Esquivar", value: 40, dodge: true },
+      { name: "Arremessar", value: 40 },
+      { name: "Charme", value: 70 },
+      { name: "Disfarce", value: 80 },
+      { name: "Encontrar", value: 50 },
+      { name: "Escalar", value: 80 },
+      { name: "Furtividade", value: 95 },
+      { name: "Incitar Frenesi", value: 95 },
+      { name: "Intimidação", value: 55 },
+      { name: "Lábia", value: 70 },
+      { name: "Mythos de Cthulhu", value: 38 },
+      { name: "Ocultismo", value: 50 },
+      { name: "Persuasão", value: 80 },
+      { name: "Psicologia", value: 45 },
+      { name: "Saltar", value: 60 },
+      { name: "Língua (Inglês)", value: 55 },
+      { name: "Língua (Kikuyu)", value: 90 },
+      { name: "Língua (Luo)", value: 58 },
+      { name: "Língua (Maasai)", value: 54 },
+      { name: "Língua (Nandi)", value: 58 },
+      { name: "Língua (Swahili)", value: 95 }
+    ],
+    weapons: [
+      { name: "Briga", skillName: "Briga", value: 50, damage: "1D3", addStrenth: true, melee: true },
+      { name: "Adaga", skillName: "Briga", value: 50, damage: "1D4", addStrenth: true, melee: true },
+      { name: "Panga", skillName: "Briga", value: 50, damage: "1D8", addStrenth: true, melee: true },
+      { name: "Faca de Arremesso Africana", skillName: "Arremessar", value: 30, damage: "1D4+2 (+1D4† ao remover)", addStrenth: false, melee: false }
+    ]
+  },
+  // VAMPIROS DE FOGO (DUAS VARIEDADES)
+  ...[
+    { tag: "Vermelho", con: 30, dex: 60, pow: 75, hp: 6 },
+    { tag: "Azul",     con: 40, dex: 80, pow: 50, hp: 8 }
+  ].map(v => ({
+    name: `Vampiro de Fogo ${v.tag}`,
+    type: "creature",
+    subFolder: "Adversários e Monstros",
+    characteristics: { str: null, con: v.con, siz: 1, dex: v.dex, int: 60, app: null, pow: v.pow, edu: null, luck: null },
+    attribs: { hp: { value: v.hp, max: v.hp }, mp: { value: 15, max: 15 }, san: { value: null, max: null }, mov: 11, db: "0", build: 0, armor: "Imune a armas de material comum (lâminas, balas etc.); sofre dano de água" },
+    infos: { occupation: "Entidade de fogo (voa, MOV 11)" },
+    attacksPerRound: "1",
+    sanLoss: { checkPassed: "0", checkFailled: "1D6" },
+    biography: `<p><strong>Ataques:</strong> toca a vítima (choque térmico) causando 2D6 pontos de dano; se o alvo passar em um teste de CON, recebe apenas metade do dano. Pode atear fogo a objetos inanimados pelo contato; as vítimas devem fazer um teste de Sorte ou suas roupas pegam fogo (causando 1D6 de dano por rodada até que o fogo seja apagado).</p>
+    <p><strong>Drenar PMs:</strong> no mesmo ataque, um vampiro de fogo tenta roubar pontos de magia de sua vítima. Faça um teste resistido de POD: se o vampiro de fogo ganhar, ele rouba 1D10 pontos de magia da vítima; se o alvo ganhar, o vampiro de fogo perde um ponto de magia. A cada ataque do vampiro de fogo, faça duas jogadas — uma para determinar o ataque de calor e outra para determinar a perda de pontos de magia.</p>
+    <p><strong>Armadura:</strong> não é afetado por armas de material comum (lâminas, balas, etc.). Água causa no vampiro de fogo um ponto de dano para cada meio galão (2 litros) jogado sobre ele; um típico extintor de incêndio causa 1D6 pontos de dano, enquanto um balde de água causa 1D3 pontos de dano. Outras substâncias também podem afetá-los; deixe os investigadores serem criativos.</p>
+    <p><strong>Feitiços:</strong> nenhum.</p>
+    <p><strong>Perda de Sanidade:</strong> 0/1D6 pontos de Sanidade por encontrar um vampiro de fogo.</p>`,
+    skills: [
+      { name: "Briga", value: 85, fighting: true },
+      { name: "Esquivar", value: 40, dodge: true }
+    ],
+    weapons: [
+      { name: "Toque (choque térmico + queimar + drenar PMs)", skillName: "Briga", value: 85, damage: "2D6", addStrenth: false, melee: true }
+    ]
+  })),
+  {
+    name: "Aquela-que-não-é-o-que-Aparenta (Forma Monstruosa)",
+    type: "creature",
+    subFolder: "Adversários e Monstros",
+    characteristics: { str: 225, con: 140, siz: 285, dex: 55, int: 65, app: null, pow: 50, edu: null, luck: null },
+    attribs: { hp: { value: 42, max: 42 }, mp: { value: 10, max: 10 }, san: { value: null, max: null }, mov: 10, db: "+5D6", build: 6, armor: "8" },
+    infos: { occupation: "Camaleão transformado em monstro semelhante a um gug" },
+    attacksPerRound: "2",
+    sanLoss: { checkPassed: "1", checkFailled: "1D8" },
+    biography: `<p>Um camaleão aparentemente bem diferente do normal, que se transforma num monstro similar a um gug: com duas vezes a altura de uma pessoa, dois braços se bifurcando de dois antebraços, cada um terminando em garras, uma boca vertical no topo da cabeça e uma língua espessa saindo de dentro dela.</p>
+    <p><strong>Ataques por rodada:</strong> 2 ou 1 (soco, esmagar ou 1 golpe de língua).</p>
+    <p><strong>Golpe de Língua Grudenta (mnbr):</strong> a língua grudenta, longa e preênsil desta criatura pode atacar, com um alcance de 12 metros. Ser pego na língua e enrolado nela causa 1D6 de dano adicional, e leva uma rodada de combate. O alvo tem uma chance de escapar, com um teste Extremo de FOR. Na rodada seguinte, a vítima vai para a boca e para o estômago da criatura e morre automaticamente. Portanto, cada Golpe de Língua Grudenta leva duas rodadas para se completar.</p>
+    <p><strong>Armadura:</strong> 8 pontos de couro. <strong>Feitiços:</strong> nenhum.</p>
+    <p><strong>Perda de Sanidade:</strong> 1/1D8 pontos de Sanidade ao encontrar Aquela.</p>`,
+    skills: [
+      { name: "Briga", value: 60, fighting: true },
+      { name: "Golpe de Língua Grudenta", value: 90, fighting: true },
+      { name: "Esquivar", value: 25, dodge: true },
+      { name: "Encontrar Moscas de Duas Pernas", value: 80 }
+    ],
+    weapons: [
+      { name: "Briga", skillName: "Briga", value: 60, damage: "1D6+5D6", addStrenth: false, melee: true },
+      { name: "Golpe de Língua Grudenta (mnbr)", skillName: "Golpe de Língua Grudenta", value: 90, damage: "1D6", addStrenth: false, melee: true }
+    ]
+  },
+  {
+    name: "Cria de Nyarlathotep: Aspecto Hypatia Masters (Cria não nascida)",
+    type: "creature",
+    subFolder: "Adversários e Monstros",
+    characteristics: { str: 45, con: 45, siz: 200, dex: 5, int: 55, app: null, pow: 40, edu: 75, luck: null },
+    attribs: { hp: { value: 24, max: 24 }, mp: { value: 8, max: 8 }, san: { value: null, max: null }, mov: 1, db: "+2D6", build: 3, armor: "0" },
+    infos: { occupation: "Cria não nascida (Hypatia Masters)", age: "32" },
+    attacksPerRound: "1",
+    sanLoss: { checkPassed: "1D3", checkFailled: "2D10" },
+    biography: `<p>Aqui, a Cria ainda não nasceu. Antes de seu nascimento, se o Aspecto Hypatia Masters for morto, a criatura meio-formada sai de seu cadáver, se transformando na <strong>Cria saída como Pai</strong> (use esse perfil). Peça por um teste coletivo de Sorte; com um sucesso, a Cria tem apenas metade de seus pontos de vida totais (por uma hora), devido a seu nascimento prematuro. Se for morta, a Cria está morta permanentemente.</p>
+    <p><strong>Combate:</strong> Briga 20% (10/4), 1D3 + 2D6 de dano (se o alvo estiver ao alcance); Esquivar n/t.</p>
+    <p><strong>Talentos Pulp:</strong> <em>Linguista:</em> consegue determinar qual língua está sendo falada (ou que está escrita); recebe um dado de bônus em teste de Língua.</p>
+    <p><strong>Armadura:</strong> nenhuma. <strong>Feitiços:</strong> nenhum.</p>
+    <p><strong>Perda de Sanidade:</strong> 1D3/2D10 pontos de Sanidade ao ver a aparência horrivelmente deformada de Hypatia Masters.</p>`,
+    skills: [
+      { name: "Briga", value: 20, fighting: true },
+      { name: "Arte/Ofício (Fotografia)", value: 70 },
+      { name: "Charme", value: 55 },
+      { name: "Dirigir Automóveis", value: 45 },
+      { name: "Encontrar", value: 40 },
+      { name: "Língua (Alemão)", value: 55 },
+      { name: "Língua (Espanhol)", value: 60 },
+      { name: "Língua (Francês)", value: 60 },
+      { name: "Língua (Inglês)", value: 75 },
+      { name: "Língua (Italiano)", value: 55 }
+    ],
+    weapons: [
+      { name: "Briga", skillName: "Briga", value: 20, damage: "1D3", addStrenth: true, melee: true }
+    ]
+  },
+  {
+    name: "Cria de Nyarlathotep: Aspecto do Pai (Cria Saída como Pai)",
+    type: "creature",
+    subFolder: "Adversários e Monstros",
+    characteristics: { str: 200, con: 125, siz: 220, dex: 50, int: 215, app: null, pow: 250, edu: null, luck: null },
+    attribs: { hp: { value: 34, max: 34 }, mp: { value: 50, max: 50 }, san: { value: null, max: null }, mov: 9, db: "+4D6", build: 5, armor: "2" },
+    infos: { occupation: "Aspecto monstruoso da Cria de Nyarlathotep" },
+    attacksPerRound: "5",
+    sanLoss: { checkPassed: "1D6", checkFailled: "1D20" },
+    biography: `<p>Nesta forma, a monstruosidade horrenda da Cria é evidente. <em>PVs 34*: se o grupo teve sucesso no teste de Sorte, metade dos pontos de vida (17) se a Cria "nasceu" da morte de Hypatia Masters.</em></p>
+    <p><strong>Ataques por rodada:</strong> 5 ou 1 (bater, espancar, raio ocular e/ou tentáculo, ou 1 esmagamento). Os tentáculos da Cria golpeiam, batem e espancam, enquanto as garras podem rasgar e dilacerar.</p>
+    <p><strong>Raio Ocular:</strong> o raio sai apenas do olho esquerdo, visto pela frente. O raio tem a aparência de um líquido espirrando, pois a energia obscena pinga e evapora assim que é emitida. Essa energia tem um brilho rosado, com alcance de 9 m e causa 1D10 de dano.</p>
+    <p><strong>Agarrão do Tentáculo Vermelho (mnbr):</strong> agarra, causando 1D10 de dano e segurando a vítima contra as bocas que ficam no tentáculo. Enquanto o alvo está preso, na rodada seguinte, tem sua carne sugada e arrancada pelas bocas, que causam 2D10 de dano por rodada. Para se soltar de um tentáculo, é necessário um teste Extremo de FOR ou DES.</p>
+    <p><strong>Cinco Bocas:</strong> automático após um Agarrão de Tentáculo Vermelho, 2D10 de dano por rodada até a vítima escapar com um teste Extremo de FOR ou DES.</p>
+    <p><strong>Esmagamento:</strong> se for usar essa opção, a Cria só faz um ataque na rodada, causando 4D6 de dano + 1D10 de queimadura de radiação em 1D4 vítimas a 3 m.</p>
+    <p><strong>Armadura:</strong> 2 pontos de couro gorduroso. <strong>Feitiços:</strong> Contactar Nyarlathotep (custa 1 ponto de magia).</p>
+    <p><strong>Perda de Sanidade:</strong> 1D6/1D20 pontos de Sanidade por encontrar esse aspecto monstruoso da cria.</p>`,
+    skills: [
+      { name: "Briga", value: 80, fighting: true },
+      { name: "Raio Ocular", value: 50, firearms: true },
+      { name: "Agarrão do Tentáculo Vermelho", value: 80, fighting: true },
+      { name: "Esmagamento", value: 90, fighting: true },
+      { name: "Esquivar", value: 25, dodge: true },
+      { name: "Encontrar", value: 35 },
+      { name: "Escutar", value: 30 }
+    ],
+    weapons: [
+      { name: "Briga", skillName: "Briga", value: 80, damage: "4D6", addStrenth: false, melee: true },
+      { name: "Raio Ocular (9 m)", skillName: "Raio Ocular", value: 50, damage: "1D10", addStrenth: false, melee: false },
+      { name: "Agarrão do Tentáculo Vermelho (mnbr)", skillName: "Agarrão do Tentáculo Vermelho", value: 80, damage: "1D10", addStrenth: false, melee: true },
+      { name: "Cinco Bocas (após agarrão)", skillName: "Agarrão do Tentáculo Vermelho", value: 100, damage: "2D10", addStrenth: false, melee: true },
+      { name: "Esmagamento", skillName: "Esmagamento", value: 90, damage: "4D6+1D10", addStrenth: false, melee: true }
+    ]
+  }
+];
+
 /**
  * Converte um objeto de dados em um Documento Actor + Items do CoC7
  */
@@ -1897,12 +2639,26 @@ async function popularCompendioAmerica() {
   );
 }
 
+async function popularCompendioQuenia() {
+  await popularPais(
+    "Quênia",
+    "#2e6b3a",
+    [
+      "Aliados e Independentes",
+      "Adversários e Monstros",
+      "Animais da África"
+    ],
+    KENYA_DATA
+  );
+}
+
 Hooks.once("ready", async () => {
   if (!game.user.isGM) return;
 
   window.MascarasCompendio = {
     popularPeru: popularCompendioPeru,
-    popularAmerica: popularCompendioAmerica
+    popularAmerica: popularCompendioAmerica,
+    popularQuenia: popularCompendioQuenia
   };
 
   const pack = game.packs.get("mascaras-compendio.personagens");
@@ -1913,6 +2669,9 @@ Hooks.once("ready", async () => {
     }
     if (!pack.folders.find(f => f.name === "América")) {
       await popularCompendioAmerica();
+    }
+    if (!pack.folders.find(f => f.name === "Quênia")) {
+      await popularCompendioQuenia();
     }
   }
 });
